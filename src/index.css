@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'JetBrains Mono', monospace;
+    background-color: #07080d;
+    color: #e2eafc;
+  }
+  
+  h1, h2, h3, .font-cinzel {
+    font-family: 'Cinzel', serif;
+  }
+}
+
+/* Custom animations for the Orb and runes */
+@keyframes orb-float {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-14px) rotate(1.5deg);
+  }
+}
+
+@keyframes orb-pulse-normal {
+  0% {
+    filter: drop-shadow(0 0 35px rgba(157, 78, 221, 0.65)) brightness(1);
+  }
+  100% {
+    filter: drop-shadow(0 0 65px rgba(199, 125, 255, 0.9)) brightness(1.25);
+  }
+}
+
+@keyframes orb-pulse-frenzy {
+  0% {
+    filter: drop-shadow(0 0 50px rgba(230, 57, 70, 0.8)) drop-shadow(0 0 90px rgba(255, 183, 3, 0.6)) brightness(1.2);
+  }
+  100% {
+    filter: drop-shadow(0 0 80px rgba(255, 0, 80, 1)) drop-shadow(0 0 120px rgba(255, 183, 3, 0.9)) brightness(1.5);
+  }
+}
+
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes spin-reverse-slow {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes float-up-fade {
+  0% {
+    opacity: 1;
+    transform: translate(-50%, -50%) translateY(0) scale(0.9);
+  }
+  20% {
+    opacity: 1;
+    transform: translate(-50%, -50%) translateY(-15px) scale(1.15);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -50%) translateY(-65px) scale(0.95);
+  }
+}
+
+.animate-orb-float {
+  animation: orb-float 5s ease-in-out infinite;
+}
+
+.animate-orb-pulse {
+  animation: orb-pulse-normal 2.8s ease-in-out infinite alternate;
+}
+
+.animate-orb-frenzy {
+  animation: orb-pulse-frenzy 0.9s ease-in-out infinite alternate;
+}
+
+.animate-spin-slow {
+  animation: spin-slow 40s linear infinite;
+}
+
+.animate-spin-reverse-slow {
+  animation: spin-reverse-slow 25s linear infinite;
+}
+
+.animate-spin-fast {
+  animation: spin-slow 8s linear infinite;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0d0f17;
+}
+::-webkit-scrollbar-thumb {
+  background: #2a2d3e;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #484d66;
+}

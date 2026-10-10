@@ -1,0 +1,6 @@
+{
+  "name": "All Hail the Orb | 萬歲法球",
+  "description": "沉浸式暗黑秘教點擊放置遊戲：供奉神秘法球、調配信徒、採集資源與執行深淵禁忌儀式。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

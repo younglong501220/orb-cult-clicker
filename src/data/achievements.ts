@@ -1,0 +1,267 @@
+import { Achievement } from '../types/game';
+
+export const INITIAL_ACHIEVEMENTS: Record<string, Achievement> = {
+  // Clicks Category
+  click_10: {
+    id: 'click_10',
+    name: '深淵啟蒙 (First Resonance)',
+    titleReward: '初叩法球者',
+    category: 'clicks',
+    description: '累計手動點擊法球 10 次',
+    target: 10,
+    unlocked: false,
+    claimed: false,
+    buffRewardDesc: '手動點擊信仰 +50% (持續 60 秒)',
+    buffType: 'click',
+    buffMultiplier: 1.5,
+    buffDuration: 60
+  },
+  click_100: {
+    id: 'click_100',
+    name: '狂熱叩問 (Zealous Inquiry)',
+    titleReward: '執念侍奉者',
+    category: 'clicks',
+    description: '累計手動點擊法球 100 次',
+    target: 100,
+    unlocked: false,
+    claimed: false,
+    buffRewardDesc: '手動點擊信仰 +100% (持續 60 秒)',
+    buffType: 'click',
+    buffMultiplier: 2.0,
+    buffDuration: 60
+  },
+  click_500: {
+    id: 'click_500',
+    name: '血色指印 (Crimson Imprint)',
+    titleReward: '法球狂徒',
+    category: 'clicks',
+    description: '累計手動點擊法球 500 次',
+    target: 500,
+    unlocked: false,
+    claimed: false,
+    buffRewardDesc: '手動點擊信仰 +150% (持續 90 秒)',
+    buffType: 'click',
+    buffMultiplier: 2.5,
+    buffDuration: 90
+  },
+  click_1500: {
+    id: 'click_1500',
+    name: '千劫共鳴 (Cosmic Vibration)',
+    titleReward: '神性共鳴者',
+    category: 'clicks',
+    description: '累計手動點擊法球 1500 次',
+    target: 1500,
+    unlocked: false,
+    claimed: false,
+    buffRewardDesc: '全資源產量 +60% (持續 120 秒)',
+    buffType: 'all',
+    buffMultiplier: 1.6,
+    buffDuration: 120
+  },
+
+  // Sacrifices Category
+  sac_1: {
+    id: 'sac_1',
+    name: '血之初試 (First Blood)',
+    titleReward: '初階行刑者',
+    category: 'sacrifices',
+    description: '執行禁忌血祭獻祭 1 名信徒',
+    target: 1,
+    unlocked: false,
+    claimed: false,
+    buffRewardDesc: '信仰產量 +50% (持續 60 秒)',
+    buffType: 'devotion',
+    buffMultiplier: 1.5,
+    buffDuration: 60
+  },
+  sac_5: {
+    id: 'sac_5',
+    name: '深淵嗜血者 (Thirst for Souls)',
+    titleReward: '冷酷大祭司',
+    category: 'sacrifices',
+    description: '累計獻祭 5 名信徒',
+    target: 5,
+    unlocked: false,
+    claimed: false,
+    buffRewardDesc: '信仰產量 +100% (持續 90 秒)',
+    buffType: 'devotion',
+    buffMultiplier: 2.0,
+    buffDuration: 90
+  },
+  sac_15: {
+    id: 'sac_15',
+    name: '靈魂收割霸主 (Lord of Blood)',
+    titleReward: '血之君主',
+    category: 'sacrifices',
+    description: '累計獻祭 15 名信徒',
+    target: 15,
+    unlocked: false,
+    claimed: false,
+    buffRewardDesc: '全資源產量 +100% (持續 120 秒)',
+    buffType: 'all',
+    buffMultiplier: 2.0,
+    buffDuration: 120
+  },
+
+  // Total Devotion Category
+  dev_500: {
+    id: 'dev_500',
+    name: '幽暗微光 (Faint Glow)',
+    titleReward: '朝聖行者',
+    category: 'production',
+    description: '累計累積採集 500 點信仰',
+    target: 500,
+    unlocked: false,
+    claimed: false,
+    buffRewardDesc: '信仰產量 +40% (持續 60 秒)',
+    buffType: 'devotion',
+    buffMultiplier: 1.4,
+    buffDuration: 60
+  },
+  dev_5000: {
+    id: 'dev_5000',
+    name: '深淵狂瀾 (Abyssal Surge)',
+    titleReward: '靈能樞紐',
+    category: 'production',
+    description: '累計累積採集 5,000 點信仰',
+    target: 5000,
+    unlocked: false,
+    claimed: false,
+    buffRewardDesc: '信仰產量 +80% (持續 90 秒)',
+    buffType: 'devotion',
+    buffMultiplier: 1.8,
+    buffDuration: 90
+  },
+  dev_50000: {
+    id: 'dev_50000',
+    name: '萬眾跪伏 (Kneeling Multitude)',
+    titleReward: '深淵代言人',
+    category: 'production',
+    description: '累計累積採集 50,000 點信仰',
+    target: 50000,
+    unlocked: false,
+    claimed: false,
+    buffRewardDesc: '全資源產量 +75% (持續 120 秒)',
+    buffType: 'all',
+    buffMultiplier: 1.75,
+    buffDuration: 120
+  },
+  dev_500000: {
+    id: 'dev_500000',
+    name: '星雲造物 (Nebula Creator)',
+    titleReward: '虛空造物者',
+    category: 'production',
+    description: '累計累積採集 500,000 點信仰',
+    target: 500000,
+    unlocked: false,
+    claimed: false,
+    buffRewardDesc: '全資源產量 +150% (持續 180 秒)',
+    buffType: 'all',
+    buffMultiplier: 2.5,
+    buffDuration: 180
+  },
+
+  // Cultist Population Category
+  cultist_5: {
+    id: 'cultist_5',
+    name: '隱秘集會 (Secret Coven)',
+    titleReward: '結社首領',
+    category: 'cultists',
+    description: '教團信徒總數達到 5 位',
+    target: 5,
+    unlocked: false,
+    claimed: false,
+    buffRewardDesc: '糧食產量 +50% (持續 60 秒)',
+    buffType: 'food',
+    buffMultiplier: 1.5,
+    buffDuration: 60
+  },
+  cultist_15: {
+    id: 'cultist_15',
+    name: '暗黑教團 (Order of the Void)',
+    titleReward: '教團導師',
+    category: 'cultists',
+    description: '教團信徒總數達到 15 位',
+    target: 15,
+    unlocked: false,
+    claimed: false,
+    buffRewardDesc: '黑石與糧食產量 +60% (持續 90 秒)',
+    buffType: 'stone',
+    buffMultiplier: 1.6,
+    buffDuration: 90
+  },
+  cultist_30: {
+    id: 'cultist_30',
+    name: '群星之眾 (Legion of Stars)',
+    titleReward: '狂熱教皇',
+    category: 'cultists',
+    description: '教團信徒總數達到 30 位',
+    target: 30,
+    unlocked: false,
+    claimed: false,
+    buffRewardDesc: '全資源產量 +80% (持續 120 秒)',
+    buffType: 'all',
+    buffMultiplier: 1.8,
+    buffDuration: 120
+  },
+
+  // Forbidden Knowledge Category
+  know_50: {
+    id: 'know_50',
+    name: '符文破譯 (Rune Decipher)',
+    titleReward: '古卷破譯者',
+    category: 'knowledge',
+    description: '累計累積 50 點禁忌知識',
+    target: 50,
+    unlocked: false,
+    claimed: false,
+    buffRewardDesc: '禁忌知識產量 +60% (持續 60 秒)',
+    buffType: 'knowledge',
+    buffMultiplier: 1.6,
+    buffDuration: 60
+  },
+  know_300: {
+    id: 'know_300',
+    name: '深淵全知 (Omniscient Eye)',
+    titleReward: '秘教大賢者',
+    category: 'knowledge',
+    description: '累計累積 300 點禁忌知識',
+    target: 300,
+    unlocked: false,
+    claimed: false,
+    buffRewardDesc: '禁忌知識產量 +120% (持續 90 秒)',
+    buffType: 'knowledge',
+    buffMultiplier: 2.2,
+    buffDuration: 90
+  },
+
+  // Ascension Category
+  asc_1: {
+    id: 'asc_1',
+    name: '跨越凡界 (Transcending Mortality)',
+    titleReward: '重生異鄉人',
+    category: 'ascension',
+    description: '完成 1 次深淵覺醒儀式',
+    target: 1,
+    unlocked: false,
+    claimed: false,
+    buffRewardDesc: '全資源產量 +100% (持續 120 秒)',
+    buffType: 'all',
+    buffMultiplier: 2.0,
+    buffDuration: 120
+  },
+  asc_3: {
+    id: 'asc_3',
+    name: '永恆輪迴主宰 (Master of Cycles)',
+    titleReward: '永恆古神',
+    category: 'ascension',
+    description: '完成 3 次深淵覺醒儀式',
+    target: 3,
+    unlocked: false,
+    claimed: false,
+    buffRewardDesc: '全資源產量 +200% (持續 180 秒)',
+    buffType: 'all',
+    buffMultiplier: 3.0,
+    buffDuration: 180
+  }
+};
