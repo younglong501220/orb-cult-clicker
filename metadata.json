@@ -1,6 +1,5 @@
 {
-  "name": "All Hail the Orb | 萬歲法球",
-  "description": "沉浸式暗黑秘教點擊放置遊戲：供奉神秘法球、調配信徒、採集資源與執行深淵禁忌儀式。",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "name": "秘球教團 Orb Cult Clicker",
+  "description": "原創宇宙秘教放置點擊遊戲：召喚信徒、升級祭壇與儀式，讓神秘法球持續成長。",
+  "requestFramePermissions": []
 }

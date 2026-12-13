@@ -77,7 +77,7 @@ export const HeaderResources: React.FC<HeaderResourcesProps> = ({
           <div className="flex flex-col">
             <div className="flex items-center gap-2">
               <span className="font-cinzel text-xs md:text-sm font-extrabold tracking-widest text-[#e0aaff]">
-                萬歲法球
+                秘球教團
               </span>
               {equippedTitle && (
                 <span className="px-2 py-0.2 rounded-full bg-gradient-to-r from-amber-950/80 to-purple-950/80 border border-amber-400/60 text-[10px] font-bold text-amber-300 font-cinzel shadow-[0_0_8px_rgba(255,183,3,0.3)]">
@@ -86,7 +86,7 @@ export const HeaderResources: React.FC<HeaderResourcesProps> = ({
               )}
             </div>
             <span className="text-[9px] text-[#8d99ae] tracking-wider uppercase font-sans">
-              ALL HAIL THE ORB
+              ORB CULT CLICKER
             </span>
           </div>
         </div>

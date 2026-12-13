@@ -216,7 +216,7 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
                   ✦ 一、核心放置循環與資源鏈 (Resource Economy)
                 </h4>
                 <p>
-                  《萬歲法球》是一款以宇宙克蘇魯秘教為背景的沉浸式點擊放置遊戲。你的目標是將一座渺小的幽暗祭壇逐步壯大為跨維度的古神教團。
+                  《秘球教團》是一款以宇宙克蘇魯秘教為背景的沉浸式點擊放置遊戲。你的目標是將一座渺小的幽暗祭壇逐步壯大為跨維度的古神教團。
                 </p>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 mt-1 font-mono text-[11px]">
                   <div className="p-2 rounded bg-[#0e1017] border border-[#202436]">
